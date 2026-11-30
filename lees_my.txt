@@ -1,0 +1,25 @@
+BEN & ieLENE — AFRIKAANSE TROUWEBWERF
+-------------------------------------
+Maak index.html oop om die webwerf plaaslik te sien.
+
+Ontwerp:
+- Roomkleurige papier/agtergrond
+- Blomme, lanterns en goue raamwerk uit die twee verwysingsbeelde
+- Donkergroen afteller
+- Terracotta- en olyfgroen aksente
+- Afrikaans deurgaans
+- Responsiewe uitleg vir selfone en rekenaars
+- Fotogalery met volskerm-kykfunksie
+
+Maklike veranderinge:
+- Datum, venue, adres en afteller: verander in script.js / index.html.
+- Foto's: vervang die lêers in images/ en behou die lêername.
+- Die RSVP-vorm is tans net 'n voorkant-voorskou; koppel dit aan 'n vormdiens voordat dit vir regte gaste gebruik word.
+
+Publisering:
+Laai die hele vouer op na Netlify (of pak die ZIP uit en sleep die vouer na Netlify se handmatige deploy-area).
+
+NUWE ONTWERPOPDATE:
+- Die eerste afdeling gebruik nou 'n volskerm-foto van die paartjie as agtergrond.
+- Die blom- en goue raamwerk lê as 'n deursigtige dekoratiewe laag bo-oor die foto.
+- Eucalyptus, donkergroen, cedar rose, terracotta, burgundy, paprika, room en goud word deur al die afdelings gebruik.

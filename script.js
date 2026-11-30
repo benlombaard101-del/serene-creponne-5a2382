@@ -1,0 +1,7 @@
+const weddingDate = new Date('2027-03-23T15:00:00+02:00').getTime();
+function updateCountdown(){const diff=Math.max(0,weddingDate-Date.now());const vals={days:Math.floor(diff/86400000),hours:Math.floor(diff%86400000/3600000),minutes:Math.floor(diff%3600000/60000),seconds:Math.floor(diff%60000/1000)};for(const [id,val] of Object.entries(vals))document.getElementById(id).textContent=val;}
+updateCountdown();setInterval(updateCountdown,1000);
+const photos=Array.from({length:10},(_,i)=>`images/paar-${String(i+1).padStart(2,'0')}.jpg`);
+const grid=document.getElementById('galleryGrid');photos.forEach((src,i)=>{const img=document.createElement('img');img.src=src;img.alt=`Foto van Ben en ieLene ${i+1}`;img.loading='lazy';img.addEventListener('click',()=>{document.getElementById('lightboxImg').src=src;document.getElementById('lightbox').classList.add('open')});grid.appendChild(img)});
+function closeBox(){document.getElementById('lightbox').classList.remove('open')}document.getElementById('closeLightbox').addEventListener('click',closeBox);document.getElementById('lightbox').addEventListener('click',e=>{if(e.target.id==='lightbox')closeBox()});document.addEventListener('keydown',e=>{if(e.key==='Escape')closeBox()});
+document.getElementById('rsvpForm').addEventListener('submit',e=>{e.preventDefault();document.getElementById('formNote').textContent='Dankie! Die RSVP-vorm moet nog aan ’n werklike indieningsdiens gekoppel word voordat gaste antwoorde kan instuur.';});
